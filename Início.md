@@ -1,0 +1,1 @@
+Bem vindo à wiki do CC-algos-hs!
