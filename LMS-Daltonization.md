@@ -2,9 +2,6 @@
 
 Nessa página, explicarei **em detalhes** como funciona o algoritmo _LMS Daltonization_ com exemplos.
 
-## Sumário
-* [Padrão sRGB](#o-que-é-srgb)
-
 ## O que é sRGB?
 
 O **sRGB (standard Red Green Blue)** é um padrão de representação de cores que define como os valores digitais de vermelho, verde e azul devem ser interpretados para produzir cores em uma tela ou em uma imagem.
